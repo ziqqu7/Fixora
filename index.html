@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fixora — Ремонт техники</title>
+    <meta name="description" content="Fixora — ремонт смартфонов, компьютеров, ноутбуков и другой техники.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+
+        <a href="#home" class="logo">
+            Fix<span>ora</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#services" data-i18n="navServices">Услуги</a>
+            <a href="#about" data-i18n="navAbout">О нас</a>
+            <a href="#reviews" data-i18n="navReviews">Отзывы</a>
+            <a href="#contact" data-i18n="navContact">Контакты</a>
+        </nav>
+
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                ☾
+            </button>
+            <select id="languageSwitcher" class="language-switcher">
+                <option value="ru">RU</option>
+                <option value="en">EN</option>
+                <option value="el">EL</option>
+                <option value="uk">UK</option>
+            </select>
+
+            <a href="#contact" class="nav-button" data-i18n="navButton">
+                Оставить заявку
+            </a>
+        </div>
+
+        <button class="mobile-menu-button" id="mobileMenuButton">
+            ☰
+        </button>
+    </div>
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">
+                    <span></span>
+                    <p data-i18n="badge">Быстрый и надёжный ремонт</p>
+                </div>
+
+                <h1 data-i18n="heroTitle">
+                    Вернём вашу технику
+                    <span>к жизни.</span>
+                </h1>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Ремонт смартфонов, ноутбуков, компьютеров и другой техники.
+                    Честные цены и гарантия на работу.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="primary-button" data-i18n="heroButton">
+                        Получить консультацию
+                    </a>
+                    <a href="#services" class="secondary-button" data-i18n="heroServices">
+                        Посмотреть услуги →
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>500+</strong>
+                        <span data-i18n="statClients">довольных клиентов</span>
+                    </div>
+                    <div>
+                        <strong>5★</strong>
+                        <span data-i18n="statRating">средняя оценка</span>
+                    </div>
+                    <div>
+                        <strong>1 год</strong>
+                        <span data-i18n="statWarranty">гарантии</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="floating-card card-one">
+                    <span>📱</span>
+                    <div>
+                        <strong data-i18n="floatingPhone">Смартфоны</strong>
+                        <small data-i18n="floatingPhoneText">Диагностика и ремонт</small>
+                    </div>
+                </div>
+
+                <div class="device">
+                    <div class="device-screen">
+                        <div class="device-icon">⚡</div>
+                        <strong>Fixora</strong>
+                        <small data-i18n="deviceText">Техника снова работает</small>
+                    </div>
+                </div>
+
+                <div class="floating-card card-two">
+                    <span>💻</span>
+                    <div>
+                        <strong data-i18n="floatingPc">Компьютеры</strong>
+                        <small data-i18n="floatingPcText">Ремонт и обслуживание</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow" data-i18n="servicesEyebrow">НАШИ УСЛУГИ</p>
+                    <h2 data-i18n="servicesTitle">
+                        Ремонтируем технику,
+                        <span>которой вы пользуетесь каждый день.</span>
+                    </h2>
+                </div>
+                <p data-i18n="servicesDescription">
+                    От небольшой замены детали до сложного ремонта —
+                    сначала проводим диагностику и объясняем проблему.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3 data-i18n="servicePhone">Смартфоны</h3>
+                    <p data-i18n="servicePhoneText">
+                        Замена экрана, аккумулятора, разъёмов и другие виды ремонта.
+                    </p>
+                    <a href="#contact" data-i18n="learnMore">Узнать больше →</a>
+                </article>
+
+                <article class="service-card featured">
+                    <div class="service-icon">💻</div>
+                    <h3 data-i18n="serviceLaptop">Ноутбуки</h3>
+                    <p data-i18n="serviceLaptopText">
+                        Чистка, ремонт, замена комплектующих и устранение неисправностей.
+                    </p>
+                    <a href="#contact" data-i18n="learnMore">Узнать больше →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3 data-i18n="servicePc">Компьютеры</h3>
+                    <p data-i18n="servicePcText">
+                        Сборка, модернизация, диагностика и ремонт компьютеров.
+                    </p>
+                    <a href="#contact" data-i18n="learnMore">Узнать больше →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🎮</div>
+                    <h3 data-i18n="serviceOther">Другая техника</h3>
+                    <p data-i18n="serviceOtherText">
+                        Поможем определить проблему и подобрать оптимальный вариант ремонта.
+                    </p>
+                    <a href="#contact" data-i18n="learnMore">Узнать больше →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <div class="about-image-content">
+                    <span>FIXORA</span>
+                    <strong>REPAIR<br>LAB</strong>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <p class="eyebrow" data-i18n="aboutEyebrow">ПОЧЕМУ FIXORA</p>
+                <h2 data-i18n="aboutTitle">
+                    Мы ремонтируем технику,
+                    а не придумываем проблемы.
+                </h2>
+                <p data-i18n="aboutText">
+                    Перед ремонтом мы проводим диагностику и объясняем,
+                    что именно произошло с устройством. Вы заранее знаете
+                    стоимость работы и не сталкиваетесь с неожиданными платежами.
+                </p>
+
+                <div class="advantages">
+                    <div class="advantage">
+                        <span>✓</span>
+                        <div>
+                            <strong data-i18n="advantageOne">Бесплатная диагностика</strong>
+                            <p data-i18n="advantageOneText">Определяем причину неисправности.</p>
+                        </div>
+                    </div>
+                    <div class="advantage">
+                        <span>✓</span>
+                        <div>
+                            <strong data-i18n="advantageTwo">Гарантия на работу</strong>
+                            <p data-i18n="advantageTwoText">Уверены в качестве своего ремонта.</p>
+                        </div>
+                    </div>
+                    <div class="advantage">
+                        <span>✓</span>
+                        <div>
+                            <strong data-i18n="advantageThree">Честные цены</strong>
+                            <p data-i18n="advantageThreeText">Никаких неожиданных расходов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section-heading centered">
+                <p class="eyebrow" data-i18n="reviewsEyebrow">ОТЗЫВЫ</p>
+                <h2 data-i18n="reviewsTitle">Клиенты говорят за нас.</h2>
+            </div>
+
+            <div class="reviews-grid">
+                <article class="review">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="reviewOne">
+                        Быстро заменили экран на телефоне. Всё работает отлично,
+                        а цена оказалась ниже, чем я ожидал.
+                    </p>
+                    <strong>Алексей</strong>
+                    <small data-i18n="reviewClient">Клиент</small>
+                </article>
+
+                <article class="review">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="reviewTwo">
+                        Принёс ноутбук, который постоянно выключался.
+                        Нашли проблему и всё исправили.
+                    </p>
+                    <strong>Мария</strong>
+                    <small data-i18n="reviewClient">Клиент</small>
+                </article>
+
+                <article class="review">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="reviewThree">
+                        Хороший сервис, всё объяснили простым языком.
+                        Обязательно обращусь ещё.
+                    </p>
+                    <strong>Дмитрий</strong>
+                    <small data-i18n="reviewClient">Клиент</small>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <p class="eyebrow" data-i18n="contactEyebrow">СВЯЗАТЬСЯ С НАМИ</p>
+                <h2 data-i18n="contactTitle">
+                    Расскажите, что случилось
+                    с вашей техникой.
+                </h2>
+                <p data-i18n="contactDescription">
+                    Оставьте заявку, и наш специалист свяжется с вами,
+                    чтобы обсудить проблему и стоимость ремонта.
+                </p>
+
+                <div class="contact-details">
+                    <div>
+                        <span>📍</span>
+                        <div>
+                            <strong data-i18n="addressTitle">Адрес</strong>
+                            <p>12 Example Street, Athens</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span>📞</span>
+                        <div>
+                            <strong data-i18n="phoneTitle">Телефон</strong>
+                            <p>+30 210 000 0000</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span>✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>hello@fixora.example</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name" data-i18n="formName">Ваше имя</label>
+                    <input type="text" id="name" placeholder="Алексей" data-i18n-placeholder="namePlaceholder" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" data-i18n="formPhone">Телефон или Email</label>
+                    <input type="text" id="phone" placeholder="+30..." data-i18n-placeholder="phonePlaceholder" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message" data-i18n="formMessage">Что нужно починить?</label>
+                    <textarea id="message" rows="5" placeholder="Например: разбился экран телефона..." data-i18n-placeholder="messagePlaceholder" required></textarea>
+                </div>
+
+                <button type="submit" class="primary-button full-width" data-i18n="formButton">
+                    Отправить заявку
+                </button>
+
+                <p class="form-note" data-i18n="formNote">
+                    Это демонстрационная форма для портфолио.
+                </p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="#home" class="logo">
+            Fix<span>ora</span>
+        </a>
+        <p data-i18n="footer">
+            © 2026 Fixora. Демонстрационный проект.
+        </p>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Наверх">
+    ↑
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
